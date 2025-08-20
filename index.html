@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PDF Tools - All-in-One PDF Solutions</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <i class="fas fa-file-pdf"></i>
+                <span>PDF Tools</span>
+            </div>
+            <div class="nav-links">
+                <a href="#" class="active">Home</a>
+                <a href="#">Tools</a>
+                <a href="#">Pricing</a>
+                <a href="#">Contact</a>
+            </div>
+            <button class="theme-toggle" id="themeToggle">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </header>
+
+    <div class="container">
+        <section class="hero">
+            <h1>All PDF Tools You Need in One Place</h1>
+            <p>Edit, convert, merge, split, compress and more - 100% free online PDF tools</p>
+            <button class="btn">
+                <i class="fas fa-bolt"></i> Get Started
+            </button>
+        </section>
+
+        <h2>Popular PDF Tools</h2>
+        <div class="tools-grid">
+            <div class="tool-card" data-tool="merge">
+                <div class="tool-card-header">
+                    <i class="fas fa-object-group"></i>
+                    <h3>Merge PDF</h3>
+                </div>
+                <div class="tool-card-body">
+                    <p>Combine multiple PDFs into one document</p>
+                </div>
+                <div class="tool-card-footer">
+                    <button class="btn use-tool-btn" data-tool="merge">Use Tool</button>
+                </div>
+            </div>
+
+            <div class="tool-card" data-tool="split">
+                <div class="tool-card-header">
+                    <i class="fas fa-cut"></i>
+                    <h3>Split PDF</h3>
+                </div>
+                <div class="tool-card-body">
+                    <p>Separate one PDF into multiple files</p>
+                </div>
+                <div class="tool-card-footer">
+                    <button class="btn use-tool-btn" data-tool="split">Use Tool</button>
+                </div>
+            </div>
+
+            <div class="tool-card" data-tool="compress">
+                <div class="tool-card-header">
+                    <i class="fas fa-compress-alt"></i>
+                    <h3>Compress PDF</h3>
+                </div>
+                <div class="tool-card-body">
+                    <p>Reduce file size while optimizing quality</p>
+                </div>
+                <div class="tool-card-footer">
+                    <button class="btn use-tool-btn" data-tool="compress">Use Tool</button>
+                </div>
+            </div>
+
+            <div class="tool-card" data-tool="convert">
+                <div class="tool-card-header">
+                    <i class="fas fa-exchange-alt"></i>
+                    <h3>Convert PDF</h3>
+                </div>
+                <div class="tool-card-body">
+                    <p>Convert to and from PDF format</p>
+                </div>
+                <div class="tool-card-footer">
+                    <button class="btn use-tool-btn" data-tool="convert">Use Tool</button>
+                </div>
+            </div>
+
+            <div class="tool-card" data-tool="edit">
+                <div class="tool-card-header">
+                    <i class="fas fa-edit"></i>
+                    <h3>Edit PDF</h3>
+                </div>
+                <div class="tool-card-body">
+                    <p>Add text, images, shapes to your PDF</p>
+                </div>
+                <div class="tool-card-footer">
+                    <button class="btn use-tool-btn" data-tool="edit">Use Tool</button>
+                </div>
+            </div>
+
+            <div class="tool-card" data-tool="protect">
+                <div class="tool-card-header">
+                    <i class="fas fa-lock"></i>
+                    <h3>Protect PDF</h3>
+                </div>
+                <div class="tool-card-body">
+                    <p>Add password and encryption to your PDF</p>
+                </div>
+                <div class="tool-card-footer">
+                    <button class="btn use-tool-btn" data-tool="protect">Use Tool</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tool Content Areas -->
+        <div id="merge-tool" class="tool-content">
+            <h2><i class="fas fa-object-group"></i> Merge PDF</h2>
+            <p>Combine multiple PDF files into a single document</p>
+            
+            <div class="upload-area">
+                <i class="fas fa-cloud-upload-alt" style="font-size: 48px; margin-bottom: 15px;"></i>
+                <h3>Drag & Drop PDF Files Here</h3>
+                <p>or</p>
+                <button class="btn">
+                    <i class="fas fa-folder-open"></i> Select Files
+                </button>
+            </div>
+            
+            <div class="action-buttons">
+                <button class="btn">
+                    <i class="fas fa-object-group"></i> Merge PDFs
+                </button>
+                <button class="btn-outline clear-tool-btn">
+                    <i class="fas fa-times"></i> Clear
+                </button>
+            </div>
+        </div>
+
+        <div id="split-tool" class="tool-content">
+            <h2><i class="fas fa-cut"></i> Split PDF</h2>
+            <p>Separate PDF pages into individual files or extract specific pages</p>
+            
+            <div class="upload-area">
+                <i class="fas fa-cloud-upload-alt" style="font-size: 48px; margin-bottom: 15px;"></i>
+                <h3>Drag & Drop PDF File Here</h3>
+                <p>or</p>
+                <button class="btn">
+                    <i class="fas fa-folder-open"></i> Select File
+                </button>
+            </div>
+            
+            <div class="action-buttons">
+                <button class="btn">
+                    <i class="fas fa-cut"></i> Split PDF
+                </button>
+                <button class="btn-outline clear-tool-btn">
+                    <i class="fas fa-times"></i> Clear
+                </button>
+            </div>
+        </div>
+
+        <div id="compress-tool" class="tool-content">
+            <h2><i class="fas fa-compress-alt"></i> Compress PDF</h2>
+            <p>Reduce the file size of your PDF without sacrificing quality</p>
+            
+            <div class="upload-area">
+                <i class="fas fa-cloud-upload-alt" style="font-size: 48px; margin-bottom: 15px;"></i>
+                <h3>Drag & Drop PDF File Here</h3>
+                <p>or</p>
+                <button class="btn">
+                    <i class="fas fa-folder-open"></i> Select File
+                </button>
+            </div>
+            
+            <div class="action-buttons">
+                <button class="btn">
+                    <i class="fas fa-compress-alt"></i> Compress PDF
+                </button>
+                <button class="btn-outline clear-tool-btn">
+                    <i class="fas fa-times"></i> Clear
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>PDF Tools</h3>
+                    <p>All-in-one solution for your PDF needs. Free, fast, and easy to use.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <p><a href="#">Home</a></p>
+                    <p><a href="#">Tools</a></p>
+                    <p><a href="#">Pricing</a></p>
+                    <p><a href="#">Contact</a></p>
+                </div>
+                <div class="footer-section">
+                    <h3>Legal</h3>
+                    <p><a href="#">Privacy Policy</a></p>
+                    <p><a href="#">Terms of Service</a></p>
+                    <p><a href="#">Data Protection</a></p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 PDF Tools. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
